@@ -19,6 +19,14 @@
 * [Neural Question Answering at BioASQ 5B](https://arxiv.org/pdf/1706.08568.pdf)
 * [Making Neural QA as Simple as Possible but not Simpler (FastQA)](https://arxiv.org/pdf/1703.04816.pdf)
 
+# Resources
+* Word Embedding
+
+|Source|Year|Dimension|Size|Corpus|
+|:---:|:---:|:---:|:---:|:---:|
+|[Biomedical natural language processing](http://bio.nlplab.org/)|2013 Dec|200|22,120,269 articles (PubMed), 672,589 (PMC), 24,181,640 types, 5.5B tokens in total| PubMed/PMC [+Wikipedia]|
+|[BioASQ word vectors](http://bioasq.org/news/bioasq-releases-continuous-space-word-vectors-obtained-applying-word2vec-pubmed-abstracts)|2014 Mar|200|10,876,004 English abstracts, 1,701,632 distinct words|PubMed|
+|[GloVe](https://nlp.stanford.edu/projects/glove/)|2015 Oct|25/50/100/200/300|6-840B tokens|Wikipedia 2014 + Gigaword 5/Common Crawl/Twitter|
 
 
 
