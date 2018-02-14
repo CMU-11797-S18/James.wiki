@@ -13,6 +13,9 @@
 # Document Ranking
 * [A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B](http://www.aclweb.org/anthology/W17-2348)
 * [Biomedical Question Answering via Weighted Neural Network Passage Retrieval](https://arxiv.org/pdf/1801.02832.pdf)
+* [Seq2seq-Attention Question Answering Model](https://web.stanford.edu/class/cs224n/reports/2761153.pdf)
+* [Teaching Machines to Read and Comprehend](https://arxiv.org/abs/1506.03340)
+* [Reading Wikipedia to Answer Open-Domain Questions](https://arxiv.org/pdf/1704.00051.pdf)
 
 # Answer Selection
 * [Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers](http://www.aclweb.org/anthology/W17-2308)
@@ -27,6 +30,5 @@
 |[Biomedical natural language processing](http://bio.nlplab.org/)|2013 Dec|200|22,120,269 articles (PubMed), 672,589 articles (PMC), 24,181,640 types, 5.5B tokens in total| PubMed/PMC [+Wikipedia]|
 |[BioASQ word vectors](http://bioasq.org/news/bioasq-releases-continuous-space-word-vectors-obtained-applying-word2vec-pubmed-abstracts)|2014 Mar|200|10,876,004 English abstracts, 1,701,632 distinct words|PubMed|
 |[GloVe](https://nlp.stanford.edu/projects/glove/)|2015 Oct|25-300|6-840B tokens|Wikipedia 2014 + Gigaword 5/Common Crawl/Twitter|
-
 
 
