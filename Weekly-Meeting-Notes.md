@@ -1,0 +1,7 @@
+# Feb 14 Class
+## Suggestions from Class
+### Query Reformulation:
+- More info on the "reformulate" part of the Buck 2017 paper
+### Passage Ranking
+- Biomedical question extraction on LiveQA
+- Question mining in PubMed data
