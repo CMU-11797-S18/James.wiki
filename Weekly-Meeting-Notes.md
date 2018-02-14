@@ -5,3 +5,5 @@
 ### Passage Ranking and Data Preparation
 - Biomedical question extraction on LiveQA
 - Question mining in PubMed data
+## Links
+- [Slides](https://docs.google.com/presentation/d/1hSOGKsh_IlXZAgcdVLBA2SC8m_SbXVyVVGnKyWTDpKM/edit?usp=sharing)
