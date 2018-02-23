@@ -9,3 +9,8 @@
 - [Difference between PubMed and PMC](https://www.nlm.nih.gov/pubs/factsheets/dif_med_pub.html)
 ## Links
 - [Presentation slides](https://docs.google.com/presentation/d/1hSOGKsh_IlXZAgcdVLBA2SC8m_SbXVyVVGnKyWTDpKM/edit?usp=sharing)
+
+# Feb 21 Class
+## Suggestions from Class
+### Query reformulation
+- reasons for adopting the proposed methods/may need error analysis
