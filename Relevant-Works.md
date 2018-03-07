@@ -22,8 +22,10 @@
 
 # Answer Selection
 * [Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers](http://www.aclweb.org/anthology/W17-2308)
-* [Neural Question Answering at BioASQ 5B](https://arxiv.org/pdf/1706.08568.pdf)
 * [Making Neural QA as Simple as Possible but not Simpler (FastQA)](https://arxiv.org/pdf/1703.04816.pdf)
+* [Neural Question Answering at BioASQ 5B](https://arxiv.org/pdf/1706.08568.pdf)
+* [Neural Domain Adaptation for Biomedical Question Answering](https://arxiv.org/pdf/1706.03610.pdf)
+   * Contains comparison w/o SQuAD
 
 # Resources
 * Word Embedding
